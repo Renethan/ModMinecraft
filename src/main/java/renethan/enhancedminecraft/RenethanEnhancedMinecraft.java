@@ -6,7 +6,9 @@ import net.minecraft.resources.Identifier;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import renethan.enhancedminecraft.item.ModItems;
+import renethan.enhancedminecraft.item.ModItemsFood;
+import renethan.enhancedminecraft.item.ModItemsIngredients;
+import renethan.enhancedminecraft.item.ModItemsTools;
 
 public class RenethanEnhancedMinecraft implements ModInitializer {
 	public static final String MOD_ID = "renethan-enhanced-minecraft";
@@ -22,7 +24,9 @@ public class RenethanEnhancedMinecraft implements ModInitializer {
 		// However, some things (like resources) may still be uninitialized.
 		// Proceed with mild caution.
 
-		ModItems.initialize();
+		ModItemsFood.initialize();
+		ModItemsTools.initialize();
+		ModItemsIngredients.initialize();
 
 		LOGGER.info("Hello Fabric world!");
 	}
