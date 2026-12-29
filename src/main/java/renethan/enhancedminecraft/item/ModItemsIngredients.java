@@ -3,6 +3,8 @@ package renethan.enhancedminecraft.item;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProvider;
+import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders;
 import renethan.enhancedminecraft.item.projectile.PineCone;
 
 /**
@@ -30,6 +32,6 @@ public class ModItemsIngredients {
     public static final Item PINE_CONE = ModItems.register(
             ModItemIds.PINE_CONE,
             PineCone::new,
-            new Item.Properties().stacksTo(16)
+            new Item.Properties().stacksTo(16).cookingFuel(ContextIntProviders.COOKING_TIME_WOOL)
     );
 }
