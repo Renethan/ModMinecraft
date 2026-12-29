@@ -15,6 +15,6 @@ public class ModItemIds {
     }
 
     public static final ResourceKey<Item> SUSPICIOUS_SUBSTANCE = create("suspicious_substance");
-
     public static final ResourceKey<Item> COOKED_ROTTEN_FLESH = create("cooked_rotten_flesh");
+    public static final ResourceKey<Item> PINE_CONE = create("pine_cone");
 }
