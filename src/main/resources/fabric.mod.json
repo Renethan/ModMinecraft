@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "renethan-enhanced-minecraft",
+	"version": "${version}",
+	"name": "renethan-enhanced-minecraft",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/renethan-enhanced-minecraft/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"renethan.enhancedminecraft.RenethanEnhancedMinecraft"
+		],
+		"client": [
+			"renethan.enhancedminecraft.client.RenethanEnhancedMinecraftClient"
+		],
+		"fabric-datagen": [
+			"renethan.enhancedminecraft.client.RenethanEnhancedMinecraftDataGenerator"
+		]
+	},
+	"mixins": [
+		"renethan-enhanced-minecraft.mixins.json",
+		{
+			"config": "renethan-enhanced-minecraft.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
