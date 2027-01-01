@@ -1,13 +1,15 @@
 package renethan.enhancedminecraft;
 
 import net.fabricmc.api.ModInitializer;
-
+import net.minecraft.core.Registry;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.Identifier;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import renethan.enhancedminecraft.entity.ModEntityTypes;
 import renethan.enhancedminecraft.event.LootTableModifications;
+import renethan.enhancedminecraft.item.ModItems;
 import renethan.enhancedminecraft.item.ModItemsIngredients;
 import renethan.enhancedminecraft.item.ModItemsFood;
 import renethan.enhancedminecraft.item.ModItemsTools;
@@ -25,6 +27,9 @@ public class RenethanEnhancedMinecraft implements ModInitializer {
 		// This code runs as soon as Minecraft is in a mod-load-ready state.
 		// However, some things (like resources) may still be uninitialized.
 		// Proceed with mild caution.
+
+		// CREATIVE TAB
+		Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, ModItems.CUSTOM_CREATIVE_TAB_KEY, ModItems.CUSTOM_CREATIVE_TAB);
 
 		// ITEMS
 		ModItemsIngredients.initialize();
